@@ -1,107 +1,46 @@
-<div align="center">
-
-# Tejas Mahajan
-
-### Full Stack Developer | MERN Stack
-
-I build responsive, user-friendly web applications using MongoDB, Express.js, React.js and Node.js.
-
+<div align="center">Tejas Mahajan
+Full Stack Developer · React Developer
+Building responsive web experiences and practical applications with modern frontend and backend technologies.
 <p>
   <a href="https://github.com/TEJASMAHAJAN1332003">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/tejasmahajan13/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://github.com/TEJASMAHAJAN1332003?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-2ea44f?style=for-the-badge&logo=github" alt="Repositories"/>
   </a>
-  <a href="https://www.instagram.com/t_jssss/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:tmahajan635@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm Tejas Mahajan, a Full Stack Developer focused on building modern web applications with the **MERN stack**. I have professional experience as a React Developer and enjoy turning ideas into responsive, practical applications.
-
-- 🎓 MCA graduate (2025).
-- 💼 Working as a React Developer.
-- 🌱 Growing my skills across the MERN stack and full stack application development.
-- 💡 Interested in clean UI, REST APIs, backend development and database design.
-- 🤝 Always open to learning, collaboration and building useful products.
-
-## 🧰 Tech Stack
-
-### Frontend
+</p></div>About
+I'm Tejas, a developer with an MCA degree and professional experience as a React Developer. I enjoy creating clean, responsive user interfaces and building applications that connect frontend experiences with APIs and databases.
+- 🎓 Education: Master of Computer Applications (MCA), 2025
+- 💼 Current focus: React development and growing as a Full Stack Developer
+- 🌱 Learning: Strengthening my skills in Java, Spring Boot, backend development and cloud technologies
+- 💬 Interests: Web development, REST APIs, database-driven applications and problem solving
+Technical Skills
+Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind" alt="HTML, CSS, JavaScript, React, Next.js, Bootstrap and Tailwind CSS"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,bootstrap,tailwind" alt="Frontend technologies"/>
 </p>
-
-### Backend
+Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="Backend technologies"/>
 </p>
-
-### Database
+Databases & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" alt="MongoDB, MySQL and PostgreSQL"/>
-</p>
-
-### Tools & Other Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,java,spring" alt="Git, GitHub, VS Code, Docker, Java and Spring Boot"/>
-</p>
-
-## 🚀 Featured Projects
-
-### Digital Menu Card
-A digital menu application with a customer-facing menu and an admin interface for managing menu items.
-
-**Technologies:** React.js · Node.js · Express.js · PostgreSQL · REST APIs
-
-### AI Logo Maker
-An academic project exploring AI-assisted logo and design idea generation.
-
-**Technologies:** Next.js · Tailwind CSS · Prisma · AI APIs · Clerk
-
-### Weather App
-A web application for checking weather information.
-
-**Repository:** [View Weather App](https://github.com/TEJASMAHAJAN1332003/weather_app)
-
-**Explore more:** [View all my public repositories](https://github.com/TEJASMAHAJAN1332003?tab=repositories)
-
-## 📈 GitHub Statistics
-
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,docker,vscode" alt="Databases and developer tools"/>
+</p>Selected Projects
+Project	Description	Technologies
+Personal Transaction Management System	A web application for managing credit and debit transactions, with REST API integration and persistent data storage.	React, Spring Boot, PostgreSQL
+Digital Menu Card	A digital menu application with an admin interface for managing menu items.	React, Node.js, Express, PostgreSQL
+AI Logo Maker	An academic project exploring AI-assisted logo and design idea generation.	Next.js, Tailwind CSS, Prisma, AI APIs
+Weather App	A web app for viewing weather information.	JavaScript, HTML, CSS
+Explore my code: All public repositories · Weather App
+GitHub Activity
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=TEJASMAHAJAN1332003&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" alt="Tejas's GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEJASMAHAJAN1332003&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/><img src="https://streak-stats.demolab.com?user=TEJASMAHAJAN1332003&hide_border=true&theme=transparent" alt="GitHub contribution streak"/></div>Achievements
+<!-- Add only achievements visible on your GitHub profile. Share your achievement names and levels to have this section completed. -->Let's Connect
+- GitHub: @TEJASMAHAJAN1332003
+- LinkedIn: Add your LinkedIn profile URL
+- Portfolio: Add your portfolio URL
+- Email: Add your professional email address
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TEJASMAHAJAN1332003&show_icons=true&rank_icon=github&hide_border=true&theme=transparent" alt="Tejas's GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TEJASMAHAJAN1332003&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages"/>
-
-<img src="https://streak-stats.demolab.com?user=TEJASMAHAJAN1332003&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
-
-</div>
-
-## 🏆 Achievements
-
-<!-- Add your verified GitHub achievements and levels here. -->
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="mailto:tmahajan635@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/tejasmahajan13/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/t_jssss/">Instagram</a> ·
-  <a href="https://github.com/TEJASMAHAJAN1332003">GitHub</a>
-</p>
-
----
-
-<div align="center">
-  <sub>Thanks for visiting my profile! Feel free to explore my repositories and connect.</sub>
+  <sub>Thanks for visiting my profile. Feel free to explore my repositories and connect!</sub>
 </div>
